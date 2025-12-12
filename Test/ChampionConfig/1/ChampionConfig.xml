@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+Lane : 1 = Top 2 = Jungle 3 = Mid 4 = Bottom 5 = Support
+Played : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Otp : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Meta : 0 = Exotique 1 = Normal 2 = Meta 3 = Op
+-->
+<root>
+    <lane>1</lane>
+    <champion>
+      <name>Dr. Mundo</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\1\\Drmundo.xml</link>
+      <image>Test//Images//DrMundo.png</image>
+    </champion>
+    <champion>
+      <name>Gangplank</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\1\\Gangplank.xml</link>
+	  <image>Test//Images//Gangplank.png</image>
+    </champion>
+    <champion>
+      <name>Quinn</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\1\\Quinn.xml</link>
+	  <image>Test//Images//Quinn.png</image>
+    </champion>
+    <champion>
+      <name>Camille</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\1\\Camille.xml</link>
+	  <image>Test//Images//Camille.png</image>
+    </champion>
+    <champion>
+      <name>Nasus</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\1\\Nasus.xml</link>
+	  <image>Test//Images//Nasus.png</image>
+    </champion>
+    <champion>
+      <name>Singed</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\1\\Singed.xml</link>
+	  <image>Test//Images//Singed.png</image>
+    </champion>
+    <champion>
+      <name>Darius</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\1\\Darius.xml</link>
+	  <image>Test//Images//Darius.png</image>
+    </champion>
+    <champion>
+      <name>Vayne</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\1\\Vayne.xml</link>
+	  <image>Test//Images//Vayne.png</image>
+    </champion>
+    <champion>
+      <name>Fiora</name>
+      <played>3</played>
+      <otp>0</otp>
+	  <meta>2</meta>
+      <link>Test\\Matchup\\1\\Fiora.xml</link>
+	  <image>Test//Images//Fiora.png</image>
+    </champion>
+    <champion>
+      <name>Jax</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\1\\\Jax.xml</link>
+	  <image>Test//Images//Jax.png</image>
+    </champion>
+    <champion>
+      <name>Poppy</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\1\\Poppy.xml</link>
+	  <image>Test//Images//Poppy.png</image>
+    </champion>
+    <champion>
+      <name>Renekton</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\1\\Renekton.xml</link>
+	  <image>Test//Images//Renekton.png</image>
+    </champion>
+</root>

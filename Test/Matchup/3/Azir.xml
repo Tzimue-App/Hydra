@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Win : Specificly design to win agains specific champion
+Loss : Specificly design to lose agains specific champion
+Syn : Synergyze with a specific champion
+kill : has kill pressure 0 = yes 1 = neutral 2 = no 
+prio : has lane priority 0 = yes 1 = neutral 2 = no
+-->
+<root>
+    <champion>
+      <name>Ahri</name>
+      <kill>2</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Viktor</name>
+      <kill>1</kill>
+      <prio>2</prio>
+    </champion>
+    <champion>
+      <name>Twisted Fate</name>
+      <kill>0</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Irelia</name>
+      <kill>1</kill>
+      <prio>2</prio>
+    </champion>
+    <champion>
+      <name>Jayce</name>
+      <kill>2</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Sylas</name>
+      <kill>1</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Kayle</name>
+      <kill>2</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Oriana</name>
+      <kill>1</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Syndra</name>
+      <kill>2</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Yasuo</name>
+      <kill>1</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Cassiopeia</name>
+      <kill>2</kill>
+      <prio>1</prio>
+    </champion>
+</root>

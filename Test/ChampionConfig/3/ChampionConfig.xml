@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+Lane : 1 = Top 2 = Jungle 3 = Mid 4 = Bottom 5 = Support
+Played : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Otp : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Meta : 0 = Exotique 1 = Normal 2 = Meta 3 = Op
+-->
+<root>
+    <lane>3</lane>
+    <champion>
+      <name>Ahri</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\3\\Ahri.xml</link>
+	  <image>Test\\Images\\Ahri.png</image>
+    </champion>
+    <champion>
+      <name>Azir</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\3\\Azir.xml</link>
+      <image>Test\\Images\\Azir.png</image>
+    </champion>
+    <champion>
+      <name>Viktor</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\\3\\Viktor.xml</link>
+	  <image>Test\\Images\\Viktor.png</image>
+    </champion>
+    <champion>
+      <name>Twisted Fate</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\3\\Twistedfate.xml</link>
+	  <image>Test\\Images\\TwistedFate.png</image>
+    </champion>
+    <champion>
+      <name>Irelia</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\3\\Irelia.xml</link>
+	  <image>Test\\Images\\Irelia.png</image>
+    </champion>
+    <champion>
+      <name>Jayce</name>
+      <played>2</played>
+      <otp>2</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\3\\Jayce.xml</link>
+	  <image>Test\\Images\\Jayce.png</image>
+    </champion>
+    <champion>
+      <name>Sylas</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\3\\Sylas.xml</link>
+	  <image>Test\\Images\\Sylas.png</image>
+    </champion>
+    <champion>
+      <name>Kayle</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\3\\Kayle.xml</link>
+	  <image>Test\\Images\\Kayle.png</image>
+    </champion>
+    <champion>
+      <name>Oriana</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\3\\Oriana.xml</link>
+	  <image>Test\\Images\\Oriana.png</image>
+    </champion>
+    <champion>
+      <name>Syndra</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\3\\Syndra.xml</link>
+	  <image>Test\\Images\\Syndra.png</image>
+    </champion>
+    <champion>
+      <name>Yasuo</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\\3\\Yasuo.xml</link>
+	  <image>Test\\Images\\Yasuo.png</image>
+    </champion>
+    <champion>
+      <name>Cassiopeia</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\3\\Cassiopeia.xml</link>
+	  <image>Test\\Images\\Cassiopeia.png</image>
+    </champion>
+</root>

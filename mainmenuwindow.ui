@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainMenuWindow</class>
+ <widget class="QMainWindow" name="MainMenuWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1080</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1920</width>
+    <height>1080</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Draft Assist</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(70, 70, 70);
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="DraftWindow">
+    <property name="geometry">
+     <rect>
+      <x>800</x>
+      <y>600</y>
+      <width>261</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+   background-color: rgb(3,121, 135);
+font: 20pt &quot;Javanese Text&quot;;
+border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);
+color: rgb(255, 255, 255);
+}
+
+QPushButton:hover:!pressed
+{
+  background-color: rgb(71,197,210);
+}h</string>
+    </property>
+    <property name="text">
+     <string>Draft</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="ChampionInfo">
+    <property name="geometry">
+     <rect>
+      <x>800</x>
+      <y>380</y>
+      <width>261</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+   background-color: rgb(3,121, 135);
+font: 20pt &quot;Javanese Text&quot;;
+border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);
+color: rgb(255, 255, 255);
+}
+
+QPushButton:hover:!pressed
+{
+  background-color: rgb(71,197,210);
+}h</string>
+    </property>
+    <property name="text">
+     <string>Champion info</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="MatchUpWindow">
+    <property name="geometry">
+     <rect>
+      <x>800</x>
+      <y>490</y>
+      <width>261</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+   background-color: rgb(3,121, 135);
+font: 20pt &quot;Javanese Text&quot;;
+border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);
+color: rgb(255, 255, 255);
+}
+
+QPushButton:hover:!pressed
+{
+  background-color: rgb(71,197,210);
+}h</string>
+    </property>
+    <property name="text">
+     <string>Match up</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Update">
+    <property name="geometry">
+     <rect>
+      <x>800</x>
+      <y>710</y>
+      <width>261</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+   background-color: rgb(3,121, 135);
+font: 20pt &quot;Javanese Text&quot;;
+border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);
+color: rgb(255, 255, 255);
+}
+
+QPushButton:hover:!pressed
+{
+  background-color: rgb(71,197,210);
+}h</string>
+    </property>
+    <property name="text">
+     <string>Update</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="logo">
+    <property name="geometry">
+     <rect>
+      <x>590</x>
+      <y>50</y>
+      <width>661</width>
+      <height>311</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1920</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="layoutDirection">
+    <enum>Qt::LeftToRight</enum>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 0, 0, 255), stop:0.339795 rgba(255, 0, 0, 255), stop:0.339799 rgba(255, 255, 255, 255), stop:0.662444 rgba(255, 255, 255, 255), stop:0.662469 rgba(0, 0, 255, 255), stop:1 rgba(0, 0, 255, 255));
+border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(85, 255, 0, 255), stop:1 rgba(255, 255, 255, 255));
+QPushButton#Update { background-color: red }</string>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

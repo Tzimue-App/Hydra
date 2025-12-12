@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+Lane : 1 = Top 2 = Jungle 3 = Mid 4 = Bottom 5 = Support
+Played : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Otp : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Meta : 0 = Exotique 1 = Normal 2 = Meta 3 = Op
+-->
+<root>
+    <lane>5</lane>
+    <champion>
+      <name>Zyra</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\5\\Zyra.xml</link>
+	  <image>Test\\Images\\Zyra.png</image>
+    </champion>
+    <champion>
+      <name>Thresh</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\5\\Thresh.xml</link>
+	  <image>Test\\Images\\Thresh.png</image>
+    </champion>
+    <champion>
+      <name>Sona</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\5\\Sona.xml</link>
+	  <image>Test\\Images\\Sona.png</image>
+    </champion>
+    <champion>
+      <name>Rell</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\5\\Rell.xml</link>
+	 <image>Test\\Images\\Rell.png</image>
+    </champion>
+    <champion>
+      <name>Lulu</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\\5\\Lulu.xml</link>
+	  <image>Test\\Images\\lulu.png</image>
+    </champion>
+    <champion>
+      <name>Taric</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\5\\Taric.xml</link>
+	  <image>Test\\Images\\Taric.png</image>
+    </champion>
+    <champion>
+      <name>Janna</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\5\\Janna.xml</link>
+	  <image>Test\\Images\\Janna.png</image>
+    </champion>
+    <champion>
+      <name>Galio</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\5\\Galio.xml</link>
+	  <image>Test\\Images\\Galio.png</image>
+    </champion>
+    <champion>
+      <name>Zilean</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\5\\Zilean.xml</link>
+	  <image>Test\\Images\\Zilean.png</image>
+    </champion>
+    <champion>
+      <name>Alistar</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\5\\Alistar.xml</link>
+      <image>Test\\Images\\Alistar.png</image>
+    </champion>
+    <champion>
+      <name>Bard</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\5\\Bard.xml</link>
+	  <image>Test\\Images\\Bard.png</image>
+    </champion>
+    <champion>
+      <name>Braum</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\5\\Braum.xml</link>
+	  <image>Test\\Images\\Braum.png</image>
+    </champion>
+</root>

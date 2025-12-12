@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Win : Specificly design to win agains specific champion
+Loss : Specificly design to lose agains specific champion
+Syn : Synergyze with a specific champion
+kill : has kill pressure 0 = yes 1 = neutral 2 = no 
+prio : has lane priority 0 = yes 1 = neutral 2 = no
+-->
+<root>
+    <champion>
+      <name>Zyra</name>
+      <kill>2</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Thresh</name>
+      <kill>0</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Sona</name>
+      <kill>2</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Rell</name>
+      <kill>1</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Lulu</name>
+      <kill>1</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Taric</name>
+      <kill>0</kill>
+      <prio>2</prio>
+    </champion>
+    <champion>
+      <name>Janna</name>
+      <kill>0</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Zilean</name>
+      <kill>2</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Alistar</name>
+      <kill>1</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Bard</name>
+      <kill>2</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Braum</name>
+      <kill>2</kill>
+      <prio>1</prio>
+    </champion>
+</root>

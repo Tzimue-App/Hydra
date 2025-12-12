@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+Lane : 1 = Top 2 = Jungle 3 = Mid 4 = Bottom 5 = Support
+Played : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Otp : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Meta : 0 = Exotique 1 = Normal 2 = Meta 3 = Op
+-->
+<root>
+    <lane>4</lane>
+    <champion>
+      <name>Ashe</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\4\\Ashe.xml</link>
+	  <image>Test\\Images\\Ashe.png</image>
+    </champion>
+    <champion>
+      <name>Caitlyn</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\4\\Caitlyn.xml</link>
+	  <image>Test\\Images\\Caitlyn.png</image>
+    </champion>
+    <champion>
+      <name>Aphelios</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\4\\Aphelios.xml</link>
+	  <image>Test\\Images\\Aphelios.png</image>
+    </champion>
+    <champion>
+      <name>Miss Fortune</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\4\\Missfortune.xml</link>
+      <image>Test\\Images\\MissFortune.png</image>
+    </champion>
+    <champion>
+      <name>Jhin</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\\4\\Jhin.xml</link>
+	  <image>Test\\Images\\Jhin.png</image>
+    </champion>
+    <champion>
+      <name>Karthus</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\4\\Karthus.xml</link>
+	  <image>Test\\Images\\Karthus.png</image>
+    </champion>
+    <champion>
+      <name>Jinx</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\\4\\Jinx.xml</link>
+	  <image>Test\\Images\\Jinx.png</image>
+    </champion>
+    <champion>
+      <name>Syndra</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\4\\Syndra.xml</link>
+      <image>Test\\Images\\Syndra.png</image>
+    </champion>
+    <champion>
+      <name>Samira</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\4\\Samira.xml</link>
+	  <image>Test\\Images\\Samira.png</image>
+    </champion>
+    <champion>
+      <name>Tristana</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\4\\Tristana.xml</link>
+	  <image>Test\\Images\\Tristana.png</image>
+    </champion>
+    <champion>
+      <name>Vayne</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\4\\Vayne.xml</link>
+	  <image>Test\\Images\\Vayne.png</image>
+    </champion>
+    <champion>
+      <name>Yasuo</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\4\\Yasuo.xml</link>
+	  <image>Test\\Images\\Yasuo.png</image>
+    </champion>
+</root>

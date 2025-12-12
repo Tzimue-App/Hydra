@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+Lane : 1 = Top 2 = Jungle 3 = Mid 4 = Bottom 5 = Support
+Played : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Otp : 0 = None of the teams 1 = Allied team 2 = Ennemy team 3 = Both teams
+Meta : 0 = Exotique 1 = Normal 2 = Meta 3 = Op
+-->
+<root>
+    <lane>2</lane>
+    <champion>
+      <name>Graves</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\\2\\Graves.xml</link>
+	  <image>Test\\Images\\Graves.png</image>
+    </champion>
+    <champion>
+      <name>Shaco</name>
+      <played>2</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\2\\Shaco.xml</link>
+	  <image>Test\\Images\\Shaco.png</image>	
+    </champion>
+    <champion>
+      <name>Nocturne</name>
+      <played>0</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\2\\Nocturne.xml</link>
+	  <image>Test\\Images\\Nocturne.png</image>
+    </champion>
+    <champion>
+      <name>Nidalee</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\2\\Nidalee.xml</link>
+	  <image>Test\\Images\\Nidalee.png</image>
+    </champion>
+    <champion>
+      <name>Trundle</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\2\\Trundle.xml</link>
+	  <image>Test\\Images\\Trundle.png</image>
+    </champion>
+    <champion>
+      <name>Master Yi</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\2\\Masteryi.xml</link>
+	  <image>Test\\Images\\MasterYi.png</image>
+    </champion>
+    <champion>
+      <name>Kha'Zix</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\2\\Khazix.xml</link>
+	  <image>Test\\Images\\KhaZix.png</image>
+    </champion>
+    <champion>
+      <name>Viego</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\\2\\Viego.xml</link>
+	  <image>Test\\Images\\Viego.png</image>
+    </champion>
+    <champion>
+      <name>Lee Sin</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>3</meta>
+      <link>Test\\Matchup\\2\\Leesin.xml</link>
+	  <image>Test\\Images\\LeeSin.png</image>
+    </champion>
+    <champion>
+      <name>Vi</name>
+      <played>3</played>
+      <otp>0</otp>
+      <meta>2</meta>
+      <link>Test\\Matchup\\2\\Vi.xml</link>
+	  <image>Test\\Images\\Vi.png</image>
+    </champion>
+    <champion>
+      <name>Udyr</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>0</meta>
+      <link>Test\\Matchup\\2\\Udyr.xml</link>
+	  <image>Test\\Images\\Udyr.png</image>
+    </champion>
+    <champion>
+      <name>Jarvan IV</name>
+      <played>1</played>
+      <otp>0</otp>
+      <meta>1</meta>
+      <link>Test\\Matchup\\2\\Jarvan.xml</link>
+	  <image>Test\\Images\\Jarvan.png</image>
+    </champion>
+</root>

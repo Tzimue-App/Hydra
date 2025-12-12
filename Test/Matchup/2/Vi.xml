@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Win : Specificly design to win agains specific champion
+Loss : Specificly design to lose agains specific champion
+Syn : Synergyze with a specific champion
+kill : has kill pressure 0 = yes 1 = neutral 2 = no 
+prio : has lane priority 0 = yes 1 = neutral 2 = no
+-->
+<root>
+    <champion>
+      <name>Graves</name>
+      <kill>1</kill>
+      <prio>2</prio>
+    </champion>
+    <champion>
+      <name>Shaco</name>
+      <kill>1</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Lee Sin</name>
+      <kill>2</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Nidalee</name>
+      <kill>1</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Trundle</name>
+      <kill>1</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Master Yi</name>
+      <kill>1</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Kha'Zix</name>
+      <kill>1</kill>
+      <prio>0</prio>
+    </champion>
+    <champion>
+      <name>Viego</name>
+      <kill>1</kill>
+      <prio>2</prio>
+    </champion>
+    <champion>
+      <name>Nocturne</name>
+      <kill>1</kill>
+      <prio>2</prio>
+    </champion>
+    <champion>
+      <name>Udyr</name>
+      <kill>2</kill>
+      <prio>1</prio>
+    </champion>
+    <champion>
+      <name>Jarvan IV</name>
+      <kill>1</kill>
+      <prio>1</prio>
+    </champion>
+</root>

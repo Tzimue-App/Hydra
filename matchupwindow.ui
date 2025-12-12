@@ -1,0 +1,3340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MatchUpWindow</class>
+ <widget class="QMainWindow" name="MatchUpWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1080</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Match up</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(70, 70, 70);</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QRadioButton" name="radioPrioWin1">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>250</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre1">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>250</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss1">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>250</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio1">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>250</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill1">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>280</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin1">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>280</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre1">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>280</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss1">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>280</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QListWidget" name="listRole">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>250</y>
+      <width>91</width>
+      <height>121</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);
+color: white; </string>
+    </property>
+    <item>
+     <property name="text">
+      <string>Top</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Jungle</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Mid</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Bottom</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Support</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QListWidget" name="listChampion">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>380</y>
+      <width>101</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);
+color: white; </string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="searchButton">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>550</y>
+      <width>101</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+   background-color: rgb(3,121, 135);
+font: &quot;Javanese Text&quot;;
+border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);
+color: rgb(255, 255, 255);
+}
+
+QPushButton:hover:!pressed
+{
+  background-color: rgb(71,197,210);
+}</string>
+    </property>
+    <property name="text">
+     <string>Rechercher</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="updateButton">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>590</y>
+      <width>101</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton
+{
+   background-color: rgb(3,121, 135);
+font: &quot;Javanese Text&quot;;
+border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);
+color: rgb(255, 255, 255);
+}
+
+QPushButton:hover:!pressed
+{
+  background-color: rgb(71,197,210);
+}</string>
+    </property>
+    <property name="text">
+     <string>Mettre à jour</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste1">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>250</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare1">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>250</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre2">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>310</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio2">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>310</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss2">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>340</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss2">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>310</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre2">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>340</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare2">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>310</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste2">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>310</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill2">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>340</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin2">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>310</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin2">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>340</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre3">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>370</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio3">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>370</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss3">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>400</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss3">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>370</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre3">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>400</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare3">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>370</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste3">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>370</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill3">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>400</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin3">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>370</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin3">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>400</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre4">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>430</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio4">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>430</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss4">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>460</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss4">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>430</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre4">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>460</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare4">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>430</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste4">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>430</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill4">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>460</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin4">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>430</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin4">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>460</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre5">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>490</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio5">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>490</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss5">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>520</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss5">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>490</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre5">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>520</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare5">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>490</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste5">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>490</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill5">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>520</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin5">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>490</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin5">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>520</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre6">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>550</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio6">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>550</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss6">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>580</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss6">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>550</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre6">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>580</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare6">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>550</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste6">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>550</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill6">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>580</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin6">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>550</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin6">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>580</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre7">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>610</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio7">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>610</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss7">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>640</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss7">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>610</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre7">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>640</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare7">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>610</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste7">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>610</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill7">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>640</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin7">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>610</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin7">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>640</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre8">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>670</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio8">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>670</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss8">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>700</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss8">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>670</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre8">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>700</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare8">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>670</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste8">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>670</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill8">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>700</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin8">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>670</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin8">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>700</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre9">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>730</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio9">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>730</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss9">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>760</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss9">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>730</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre9">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>760</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare9">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>730</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste9">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>730</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill9">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>760</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin9">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>730</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin9">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>760</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre10">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>790</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio10">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>790</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss10">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>820</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss10">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>790</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre10">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>820</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare10">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>790</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste10">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>790</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill10">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>820</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin10">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>790</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin10">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>820</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioNeutre11">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>850</y>
+      <width>61</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="prio11">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>850</y>
+      <width>47</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:white;</string>
+    </property>
+    <property name="text">
+     <string>Prio</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillLoss11">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>880</y>
+      <width>121</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioLoss11">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>850</y>
+      <width>121</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion Comparé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillNeutre11">
+    <property name="geometry">
+     <rect>
+      <x>1020</x>
+      <y>880</y>
+      <width>61</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Neutre</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championCompare11">
+    <property name="geometry">
+     <rect>
+      <x>1260</x>
+      <y>850</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="championTeste11">
+    <property name="geometry">
+     <rect>
+      <x>780</x>
+      <y>850</y>
+      <width>51</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-width: 2px;
+border-style: outset;
+border-color: rgb(200, 170, 110);</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="kill11">
+    <property name="geometry">
+     <rect>
+      <x>850</x>
+      <y>880</y>
+      <width>47</width>
+      <height>13</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:white;</string>
+    </property>
+    <property name="text">
+     <string>Kill</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioPrioWin11">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>850</y>
+      <width>111</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioKillWin11">
+    <property name="geometry">
+     <rect>
+      <x>910</x>
+      <y>880</y>
+      <width>111</width>
+      <height>17</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+color: white;
+}
+
+QRadioButton::indicator {
+width: 11px;
+height: 11px;
+border-radius: 5px;
+border: 1px solid; 
+}
+
+QRadioButton::indicator::unchecked{ 
+border-color: rgb(235, 140, 139);
+background-color: rgb(235, 140, 139);
+}
+
+QRadioButton::indicator::checked{ 
+
+border-color: rgb(148, 209, 158);
+background-color: rgb(148, 209, 158);
+}</string>
+    </property>
+    <property name="text">
+     <string>Champion testé</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1920</width>
+     <height>20</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
